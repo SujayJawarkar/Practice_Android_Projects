@@ -157,4 +157,4 @@ fun ShareQuoteScreenPreview() {
     ShareQuoteTheme {
         ShareQuoteScreen()
     }
-}
+}   
